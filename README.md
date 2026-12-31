@@ -2,7 +2,7 @@
 순수 HTML, CSS, JavaScript로 만든 교육자 개인 포트폴리오. 코디세이 첫 미션의 핵심인 이벤트 → 상태 → DOM 렌더링을 연습한다.
 
 ## 배포 URL
-예정 주소: https://sunhan888.github.io/my-portfolio/ (GitHub Pages 설정 후 실제 접속 확인 필요)
+주소: https://sunhan888.github.io/my-portfolio/ 
 
 ## 사용 기술
 - HTML5 시맨틱 구조, 접근성 속성
