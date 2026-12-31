@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나의 포트폴리오 | SUN</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header id="header">
+    <nav aria-label="주 메뉴">
+      <a class="logo" href="#hero">SUN<span>.</span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="#hero">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="theme-toggle" type="button" aria-label="다크 모드" aria-pressed="false">☾</button>
+        <button id="menu-toggle" type="button" aria-label="메뉴 열기" aria-controls="nav-links" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="hero">
+      <p class="eyebrow">EDUCATOR · CREATOR</p>
+      <h1>안녕하세요, SUN입니다.</h1>
+      <p>교육과 기술을 연결하며 새로운 배움의 경험을 만듭니다.</p>
+      <div class="hero-actions"><a class="button" href="#projects">프로젝트 보기</a><a class="button secondary" href="#contact">문의하기</a></div>
+    </section>
+    <section id="about" class="reveal">
+      <p class="eyebrow">01 / ABOUT</p><h2>About Me</h2>
+      <div class="about-layout">
+        <img class="profile" src="images/profile.svg" alt="SUN의 이니셜을 표현한 임시 프로필 일러스트" width="160" height="160">
+        <div><h3>교육과 기술을 연결하는 사람</h3><p>유아와 초등학생을 대상으로 코딩과 로봇 교육을 진행하며, 아이들이 기술을 통해 자신의 생각을 표현할 수 있도록 돕습니다. 현재 웹 개발을 학습하고 있습니다.</p></div>
+      </div>
+    </section>
+    <section id="skills" class="reveal">
+      <p class="eyebrow">02 / SKILLS</p><h2>Skills</h2>
+      <ul class="skills-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Creative Coding</li><li>Robotics</li></ul>
+    </section>
+    <section id="projects" class="reveal">
+      <p class="eyebrow">03 / PROJECTS</p><h2>GitHub Projects</h2>
+      <p>GitHub 공개 저장소를 실시간으로 불러옵니다.</p>
+      <div id="project-filters" class="filters" aria-label="프로젝트 언어 필터" hidden></div>
+      <p id="project-status" role="status" aria-live="polite">로딩 중...</p>
+      <button id="retry-button" type="button" class="button" hidden>다시 시도</button>
+      <div id="project-grid" class="project-grid" aria-busy="true"></div>
+    </section>
+    <section id="contact" class="reveal">
+      <p class="eyebrow">04 / CONTACT</p><h2>Contact</h2>
+      <p>문의 폼 유효성 검사 실습입니다. 실제 이메일은 전송하지 않습니다.</p>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="name">이름</label><input id="name" name="name" required autocomplete="name" aria-describedby="name-error"><span id="name-error" class="field-error" aria-live="polite"></span></div>
+        <div class="field"><label for="email">이메일</label><input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-error"><span id="email-error" class="field-error" aria-live="polite"></span></div>
+        <div class="field"><label for="message">메시지</label><textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea><span id="message-error" class="field-error" aria-live="polite"></span></div>
+        <button type="submit" class="button">제출하기</button><p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>© 2026 SUN. All rights reserved.</p><a id="github-link" href="https://github.com/sunhan888" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
+  <button id="scroll-top" type="button" aria-label="맨 위로 이동" hidden>↑</button>
+</body>
+</html>
