@@ -1,5 +1,5 @@
 # My Portfolio
-순수 HTML, CSS, JavaScript로 만든 교육자 개인 포트폴리오. 코디세이 첫 미션의 핵심인 이벤트 → 상태 → DOM 렌더링을 연습한다.
+순수 HTML, CSS, JavaScript로 만든 교육자 개인 포트폴리오. 코디세이 첫 미션의 핵심인 이벤트 → 상태 → DOM 렌더링을 연습하기 위함.
 
 ## 배포 URL
 주소: https://sunhan888.github.io/my-portfolio/ 
@@ -12,7 +12,7 @@
 - 외부 라이브러리 없음
 
 ## 실행
-VS Code에서 프로젝트 폴더를 열고 index.html을 Live Server로 실행한다. `js/main.js`의 `GITHUB_USER`를 본인 계정으로 확인한다. 프로필 SVG는 임시 이니셜 이미지이며 실제 사진으로 바꿀 수 있다.
+VS Code에서 프로젝트 폴더를 열고 index.html을 Live Server로 실행해봄. 
 
 ## 기능 및 기준값
 - 모바일 햄버거 메뉴: 768px 미만, `classList.toggle('active')`
@@ -32,16 +32,14 @@ VS Code에서 프로젝트 폴더를 열고 index.html을 Live Server로 실행�
 5. 언어 필터 클릭 → `state.filter` 변경 → `renderProjects()` → 카드 목록 변경
 
 ## 스크린샷
-아래는 격리된 Chromium 테스트 환경에서 HTML/CSS/JS를 주입하고 API 및 localStorage를 모의 처리해 촬영한 초기 예시이다. 실제 Live Server 실행, 실제 GitHub API 및 브라우저 저장소는 아직 검증하지 않았다. 실제 배포 후 본인 저장소 데이터가 표시되는 화면으로 교체한다.
-
 ![데스크톱](screenshots/desktop.png)
 ![모바일](screenshots/mobile.png)
 ![다크 모드](screenshots/dark.png)
 
 ## 검증 체크리스트
-- [ ] 실제 GitHub 공개 저장소 조회
-- [ ] 모바일 메뉴 열기/닫기, 앵커 이동
-- [ ] 다크 모드 변경 및 새로고침 유지
-- [ ] 헤더와 맨 위 버튼, 스크롤 애니메이션
-- [ ] 폼 빈값/잘못된 이메일/정상 제출
-- [ ] GitHub Pages 접속 및 기능 재검증
+- [v] 실제 GitHub 공개 저장소 조회
+- [v] 모바일 메뉴 열기/닫기, 앵커 이동
+- [v] 다크 모드 변경 및 새로고침 유지
+- [v] 헤더와 맨 위 버튼, 스크롤 애니메이션
+- [v] 폼 빈값/잘못된 이메일/정상 제출
+- [v] GitHub Pages 접속 및 기능 재검증
